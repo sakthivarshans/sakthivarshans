@@ -31,7 +31,7 @@
 ## Currently
 
 - B.Tech CSE @ Karunya Institute of Technology and Sciences (2023–2027)
-- VP @ Code Craft Club — running workshops and hackathons for 100+ students
+- President @ Code Craft Club — running workshops and hackathons for 100+ students
 - Open to: AI Engineer · ML Engineer · AI Architect roles & research collaborations
 
 ## Connect
