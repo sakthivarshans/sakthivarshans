@@ -36,4 +36,4 @@
 
 ## Connect
 
-[Portfolio](https://sakthivarshan.vercel.app) · [LinkedIn](https://linkedin.com/in/sakthivarshans10) · [Medium](https://medium.com/@sakthivarshans)
+[Portfolio](https://sakthivarshan.vercel.app) · [LinkedIn](https://linkedin.com/in/sakthivarshans10) · [Medium](https://medium.com/@email2sakthi.s)
