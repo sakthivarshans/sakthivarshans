@@ -1,57 +1,84 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Sakthivarshan</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-##  About Me
--  <em>I build products with and for AI</em>
-
-##  GitHub Stats & Trophies
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sakthivarshans"><img src="https://www.gitskins.com/api/section/stats?username=sakthivarshans&theme=github-dark&mode=dark" alt="sakthivarshans's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=sakthivarshans&theme=nightowl&hide_border=true&cache_seconds=86400" alt="sakthivarshans's GitHub Streak" width="49%" />
-</p>
+<p align="center"><img src="./header.svg" alt="Sakthivarshan S, AI engineer building agents and LLM systems" width="100%"></p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=sakthivarshans&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=sakthivarshans&theme=github-dark&mode=dark" alt="Sakthivarshan's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=sakthivarshans&theme=github-dark&mode=dark" alt="sakthivarshans's Activity Graph" />
+  <a href="https://sakthivarshan.vercel.app">Portfolio</a> ·
+  <a href="https://linkedin.com/in/sakthivarshans10">LinkedIn</a> ·
+  <a href="https://medium.com/@email2sakthi.s">Medium</a>
 </p>
 
-## 🛠️ Languages & Tools
+## About me
 
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+I'm **Sakthivarshan**, a final-year B.Tech CSE student (2023–2027) at Karunya Institute of Technology and Sciences. I like taking a real problem, understanding the people who face it, and building something that works for them, whether that is an LLM application or a system running on edge hardware.
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+I learn best by building. When I wanted to understand language models, I built one from scratch. My projects span DevOps, marine science, education, agriculture, healthcare, safety and automotive.
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+**I'm looking for AI Engineer and ML Engineer roles**, and I'm open to research collaborations.
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+## What I'm working on now
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+- **Context memory.** Models can lose track of earlier information, and I'm exploring ways to help them retain it.
+- **Multi-agent systems.** I've simulated three agents that talk to each other to search for the next breakthrough sector in physical AI.
+- **Personal AI agent.** I've started building an assistant to help with everyday tasks.
+- **Systems foundations.** I'm learning Rust.
 
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+## Selected work
 
-##  Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+### Autonomous SRE Platform
+**The problem:** production failures happen at any hour, and finding the cause by hand takes time.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=sakthivarshans&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=sakthivarshans&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=sakthivarshans&theme=github-dark&mode=dark" />
-</picture>
+**What I'm building:** an AI system that watches production, diagnoses faults and applies fixes.
 
-<div align="center">
-  <!---->
-</div>
+```mermaid
+flowchart LR
+    A[Observe] --> B[Diagnose] --> C[Act] --> D{Verify}
+    D -- healthy --> A
+    D -- still failing --> B
+```
 
-<p align="center"><sub>Sakthivarshan · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sakthivarshans">GitSkins</a></sub></p>
+**Stack:** Python, LLMs, Docker
+<!-- ADD when true: [Code](URL) | [Demo](URL) | faults tested, faults resolved, median recovery time, safety checks -->
+
+### LLM from scratch
+**Why:** using a model through an API hides how it behaves.
+
+**What I did:** built a language model myself to learn how these systems work underneath.
+<!-- ADD: [Code](URL) | architecture, parameters, dataset, loss curve, sample output -->
+
+### Personal AI agent (in progress)
+**The goal:** an assistant that helps a person get everyday tasks done, similar in idea to OpenClaw.
+<!-- ADD: [Code](URL) | tools, what needs user approval, eval results -->
+
+## More projects
+
+### Mine Rescue Rover
+An autonomous robot for mine rescue operations, bringing computer vision and embedded AI into places that are dangerous for people.  
+**Stack:** Raspberry Pi, computer vision
+
+### DataSpine
+A marine science platform that brings species identification, DNA matching and collaboration between scientists into one place.  
+**Stack:** Python, machine learning, computer vision
+
+### Noether
+A study companion for students and professionals, using retrieval-augmented generation.  
+**Stack:** Python, LLMs, RAG
+
+## How I work
+
+1. **Understand** the domain and the people facing the problem.
+2. **Experiment** to find the approach that fits.
+3. **Engineer** the solution across software and, where needed, hardware.
+
+## Skills
+
+**LLM and ML:** Python, PyTorch, TensorFlow, Transformers, RAG, scikit-learn, OpenCV  
+**Deployment:** Docker, GitHub Actions, Azure, REST APIs  
+**Data:** MySQL, Pandas, NumPy  
+**Edge:** Jetson Nano, Raspberry Pi, Arduino
+
+## Leadership
+
+President of Code Craft Club at Karunya, running workshops and hackathons for 100+ students.
+
+## Let's connect
+
+Hiring, or working on agents, memory or physical AI? [Message me on LinkedIn](https://linkedin.com/in/sakthivarshans10).
